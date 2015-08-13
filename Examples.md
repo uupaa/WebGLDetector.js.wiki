@@ -1,3 +1,4 @@
+## iOS Safari
 
 | device                                    | GPU               | WEBGL_VERSION |
 |-------------------------------------------|-------------------|---------------|
@@ -12,12 +13,11 @@
 | iPhone 6                                  | A8                | ?                                                  |
 | iPhone 6 Plus (8.1.1)                     | A8                | "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" |
 | iPad Air 2 (8.1.1)                        | A8X               | "WebGL 1.0 (OpenGL ES 2.0 Apple A8X GPU - 50.6.10)" |
-| MBP Retina, Mid 2012 10.9.5, Chrome 40    | GeForce GT 650M   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-| MBP Retina, Mid 2012 10.9.5, Chrome 43    | GeForce GT 650M   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-| MBP Retina, Mid 2014 10.9.5, Chrome 44    | Iris Pro          | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-| MBP Retina, Mid 2014 10.9.5, Chrome 41    | Iris Pro          | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-| MBA 13-inch,Late 2010,       Chrome 41    | GeForce 320M      | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-| Kindle Fire HDX 7 (3rd)      Chrome 37    |                   | "WebGL 1.0 (OpenGL ES 2.0 Amazon)"   |
+
+## Android Chrome
+
+| device                                    | GPU               | WEBGL_VERSION |
+|-------------------------------------------|-------------------|---------------|
 | Nexus 7 2nd (5.0.2) Chrome 40             |                   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | Nexus 7     (5.0.1) Chrome 41             |                   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | Nexus 5     (5.1.0) Chrome 40             |                   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
@@ -26,5 +26,15 @@
 | KYV33       (4.4.4) Chrome 36             | Adreno 330        | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | 402SH       (4.4.4) Chrome 37             | Adreno 330        | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | F-02E       (4.1.2) Chrome 41             | TEGRA AP37        | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
+| Kindle Fire HDX 7 (3rd) Chrome 37         |                   | "WebGL 1.0 (OpenGL ES 2.0 Amazon)"   |
 
+## Mac Chrome
+
+| device                                    | GPU               | WEBGL_VERSION |
+|-------------------------------------------|-------------------|---------------|
+| MBP Retina, Mid 2012 10.9.5, Chrome 40    | GeForce GT 650M   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
+| MBP Retina, Mid 2012 10.9.5, Chrome 43    | GeForce GT 650M   | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
+| MBP Retina, Mid 2014 10.9.5, Chrome 44    | Iris Pro          | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
+| MBP Retina, Mid 2014 10.9.5, Chrome 41    | Iris Pro          | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
+| MBA 13-inch,Late 2010,       Chrome 41    | GeForce 320M      | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 
