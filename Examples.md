@@ -28,4 +28,3 @@
 | F-02E       (4.1.2) Chrome 41             | TEGRA AP37        | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 
 
-
