@@ -9,7 +9,7 @@ see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#pu
 | properties | value |     |
 |------------|-------|-----|
 | [WEBGL_CONTEXT](#webgl_context) | "webgl" | enable WebGL or WebGL2 | 
-| [WEBGL_VERSION](#webgl_version) | "WebGL 1.0 (OpenGL ES 2.0 Chromium)" | WebGL Version String |
+| [WEBGL_VERSION](#webgl_version) | "WebGL 1.0 (...)" | WebGL Version String |
 | [MAX_TEXTURE_SIZE](#max_texture_size) | 16384 | Max texture size |
 
 ## WEBGL_CONTEXT
@@ -36,7 +36,14 @@ if (WebGLDetector.WEBGL_CONTEXT) {
 
 `gl.getParameter(gl.VERSION)` の値です。
 
+```js
+WebGLDetector.WEBGL_VERSION // -> "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+```
+
 ## MAX_TEXTURE_SIZE
 
 `gl.getParameter(gl.MAX_TEXTURE_SIZE)` の値です。値の範囲は 1024 〜 16384 です。
- 
+
+```js
+WebGLDetector.MAX_TEXTURE_SIZE // -> 16384
+```
