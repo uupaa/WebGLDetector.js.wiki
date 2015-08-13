@@ -38,5 +38,5 @@ if (WebGLDetector.WEBGL_CONTEXT) {
 
 ## MAX_TEXTURE_SIZE
 
-`gl.getParameter(gl.MAX_TEXTURE_SIZE)` の値です。
+`gl.getParameter(gl.MAX_TEXTURE_SIZE)` の値です。値の範囲は 1024 〜 16384 です。
  
