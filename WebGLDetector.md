@@ -30,7 +30,7 @@ WebGLDetector.detect():void は WebGL 情報の判別を行い、DETECTED, WEBGL
 
 ## DETECTED
 
-判別済みで true になります
+判別済みで true になります。
 
 ## WEBGL_CONTEXT
 
