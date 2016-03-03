@@ -10,7 +10,7 @@
 | iPhone 5 (8.3.0 b2)                       | A6  <br> "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-115.4)" |
 | iPad mini 2 (8.1.3)                       | A7  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" |
 | iPhone 5s (8.1.3)                         | A7  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" |
-| iPhone 6                                  | A8  <br> ?                                                  |
+| iPhone 6                                  | A8  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" |
 | iPhone 6 Plus (8.1.1)                     | A8  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" |
 | iPad Air 2 (8.1.1)                        | A8X <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8X GPU - 50.6.10)" |
 
@@ -37,4 +37,3 @@
 | MBP Retina, Mid 2014 10.9.5, Chrome 44    | Iris Pro        <br> "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | MBP Retina, Mid 2014 10.9.5, Chrome 41    | Iris Pro        <br> "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
 | MBA 13-inch,Late 2010,       Chrome 41    | GeForce 320M    <br> "WebGL 1.0 (OpenGL ES 2.0 Chromium)" |
-
