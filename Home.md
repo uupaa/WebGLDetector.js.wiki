@@ -1,11 +1,9 @@
 WebGLDetector.js is WebGL detector.
 
 ```js
-var wgl = WebGLDetector;
-
-wgl.detect();
-wgl.DETECTED          // -> true
-wgl.WEBGL_CONTEXT     // -> "wegbl"
-wgl.WEBGL_VERSION     // -> "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
-wgl.MAX_TEXTURE_SIZE  // -> 16384
+WebGLDetector.detect();
+WebGLDetector.DETECTED          // -> true
+WebGLDetector.WEBGL_CONTEXT     // -> "wegbl"
+WebGLDetector.WEBGL_VERSION     // -> "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+WebGLDetector.MAX_TEXTURE_SIZE  // -> 16384
 ```
