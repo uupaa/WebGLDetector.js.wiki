@@ -12,6 +12,8 @@
 | iPhone 5s (8.1.3)                         | A7  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" |
 | iPhone 6                                  | A8  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" |
 | iPhone 6 Plus (8.1.1)                     | A8  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" |
+| iPhone 6s (9.2.5)                         | A9  <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   |
+| iPhone 7  (10.0.1)                        | A10 <br> "WebGL 1.0 (OpenGL ES 2.0 Metal - 33)"             |
 | iPad Air 2 (8.1.1)                        | A8X <br> "WebGL 1.0 (OpenGL ES 2.0 Apple A8X GPU - 50.6.10)" |
 
 ## Android Chrome
