@@ -1,5 +1,7 @@
 ## iOS Safari
 
+https://www.opengl.org/wiki/Get_Context_Info
+
 | device                                    | GPU <br> WEBGL_VERSION |
 |-------------------------------------------|---------------|
 | iPad 2 (8.1.1)                            | A5  <br> "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" |
