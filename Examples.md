@@ -25,6 +25,8 @@
 
 ## iOS Simulator
 
+| DEVICE                | OS       | GPU | WEBGL_VERSION | WEBGL_RENDERER |
+|-----------------------|----------|-----|---------------|----------------|
 | iPhone 6s             | 9.3.0    |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-12.0.41)"   | "Apple Software Renderer" |
 
 ## Android Chrome
