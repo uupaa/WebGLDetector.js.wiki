@@ -9,22 +9,30 @@ see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#pu
 var wgl = WebGLDetector;
 
 wgl.detect();
+
 wgl.DETECTED          // -> true
 wgl.WEBGL_CONTEXT     // -> "wegbl"
-wgl.WEBGL_VERSION     // -> "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
-wgl.MAX_TEXTURE_SIZE  // -> 16384
+wgl.WEBGL_VERSION     // -> "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"
+wgl.WEBGL_VENDOR      // -> "Apple Inc."
+wgl.WEBGL_RENDERER    // -> "Apple A9 GPU"
+wgl.WEBGL_SL_VERSION  // -> "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.00)"
+wgl.MAX_TEXTURE_SIZE  // -> 4096
 ```
 
 | properties | value |     |
 |------------|-------|-----|
-| [WEBGL_CONTEXT](#webgl_context) | "webgl" | enable WebGL or WebGL2 | 
+| [DETECTED](#detected)           | true    | Boolean value |
+| [WEBGL_CONTEXT](#webgl_context) | "webgl" | Enable WebGL function | 
 | [WEBGL_VERSION](#webgl_version) | "WebGL 1.0 (...)" | WebGL Version String |
-| [MAX_TEXTURE_SIZE](#max_texture_size) | 16384 | Max texture size |
+| [WEBGL_VENDOR](#webgl_vendor)   | "Apple Inc." | Vendor String |
+| [WEBGL_RENDERER](#webgl_renderer) | "Apple A9 GPU" | Renderer String |
+| [WEBGL_SL_VERSION](#webgl_sl_version) | "WebGL GLSL ES 1.0..." | GL SL Version String |
+| [MAX_TEXTURE_SIZE](#max_texture_size) | 4096 | Max texture size |
 
 ## WebGLDetector.detect
 
-WebGLDetector.detect():void は WebGL 情報の判別を行い、DETECTED, WEBGL_CONTEXT, WEBGL_VERSION, MAX_TEXTURE_SIZE を設定します。  
-既に WebGLDetector.DETECTED が true の場合は何もしません。
+WebGLDetector.detect():void は WebGL 情報の判別を行い、DETECTED, WEBGL_CONTEXT, WEBGL_VERSION, WEBGL_VENDOR, WEBGL_RENDERER, WEBGL_SL_VERSION, MAX_TEXTURE_SIZE を設定します。  
+WebGLDetector.DETECTED が既に true の場合は再取得は行いません。
 
 判別には、iPhone 6 なら 300〜400ms, iPhone 5 なら 500〜600ms ほど時間がかかります。
 
@@ -58,6 +66,31 @@ if (WebGLDetector.WEBGL_CONTEXT) {
 
 ```js
 WebGLDetector.WEBGL_VERSION // -> "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+```
+
+## WEBGL_VENDOR
+
+`gl.getParameter(gl.VENDOR)` または  
+`gl.getParameter(gl.getExtension("WEBGL_debug_renderer_info").UNMASKED_VENDOR_WEBGL)` の値です。
+
+```js
+WebGLDetector.WEBGL_VENDOR // -> "Apple Inc."
+```
+
+## WEBGL_RENDERER
+
+`gl.getParameter(gl.getExtension("WEBGL_debug_renderer_info").UNMASKED_RENDERER_WEBGL)` の値です。
+
+```js
+WebGLDetector.WEBGL_RENDERER // -> "Apple A9 GPU"
+```
+
+## WEBGL_SL_VERSION
+
+`gl.getParameter(gl.SHADING_LANGUAGE_VERSION)` の値です。
+
+```js
+WebGLDetector.WEBGL_SL_VERSION // -> "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.00)"
 ```
 
 ## MAX_TEXTURE_SIZE
