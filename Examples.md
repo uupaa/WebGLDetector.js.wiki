@@ -1,8 +1,10 @@
+
+- Test page: http://uupaa.github.io/WebGLDetector.js/
+- WebGL spec: https://www.opengl.org/wiki/Get_Context_Info
+
 ## iOS Safari
 
-https://www.opengl.org/wiki/Get_Context_Info
 
-`"<major version>.<minor version>"`
 
 | DEVICE                | OS       | GPU | WEBGL_VERSION | WEBGL_RENDERER |
 |-----------------------|----------|-----|---------------|----------------|
@@ -20,6 +22,10 @@ https://www.opengl.org/wiki/Get_Context_Info
 | iPhone 6s             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | "Apple A9 GPU " |
 | iPhone SE             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | "Apple A9 GPU " |
 | iPhone 7              | 10.0.1   | A10 | "WebGL 1.0 (OpenGL ES 2.0 Metal - 33)"             | |
+
+## iOS Simulator
+
+| iPhone 6s             | 9.3.0    |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-12.0.41)"   | "Apple Software Renderer" |
 
 ## Android Chrome
 
