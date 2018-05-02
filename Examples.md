@@ -4,34 +4,38 @@
 
 ## iOS Safari
 
+MAX_TEXTURE_SIZE: 4096
 
-
-| DEVICE                | OS       | GPU | WEBGL_VERSION | WEBGL_RENDERER | MAX_TEXTURE_SIZE |
-|-----------------------|----------|-----|---------------|----------------|------------------|
-| iPad 2                | 8.1.1    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | | |
-| iPad 3                | 8.1.3    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | | |
-| iPad mini 2           | 8.1.3    | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" | | |
-| iPad mini 2           | 11.2.0   | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 111.47)" | Apple A7 GPU | 4096 |
-| iPad Air 2            | 8.1.1    | A8X | "WebGL 1.0 (OpenGL ES 2.0 Apple A8X GPU - 50.6.10)" | | |
-| iPhone 4s             | 8.1.3    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | | |
-| iPhone 5              | 8.1.3    | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | | |
-| iPhone 5              | 8.2.0 b5 | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3.1)" | | |
-| iPhone 5              | 8.3.0 b2 | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-115.4)" | | |
-| iPhone 5              | 10.3.3   | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-129)" | PowerVR SGX 543 | 4096 |
-| iPhone 5s             | 8.1.3    | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" | | |
-| iPhone 6              | 8.1.1    | A8  | "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" | | |
-| iPhone 6 Plus         | 8.1.1    | A8  | "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" | | |
-| iPhone 6s             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | Apple A9 GPU | 4096 |
-| iPhone 6s             | 10.3.3   | A9  | "WebGL 1.0 (OpenGL ES 2.0 Metal - 39.9)"   | Apple A9 GPU | 4096 |
-| iPhone SE             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | Apple A9 GPU | 4096 |
-| iPhone SE             | 11.1.1   | A9  | "WebGL 1.0 (OpenGL ES 2.0 Metal - 50.8)"   | Apple A9 GPU | 4096 |
+| DEVICE                | OS       | GPU | WEBGL_VERSION | WEBGL_RENDERER |
+|-----------------------|----------|-----|---------------|----------------|
+| iPad 2                | 8.1.1    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | |
+| iPad 3                | 8.1.3    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | |
+| iPad mini 2           | 8.1.3    | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" | |
+| iPad mini 2           | 11.2.0   | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 111.47)" | Apple A7 GPU |
+| iPad Air 2            | 8.1.1    | A8X | "WebGL 1.0 (OpenGL ES 2.0 Apple A8X GPU - 50.6.10)" | |
+| iPhone 4s             | 8.1.3    | A5  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | |
+| iPhone 5              | 8.1.3    | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3)" | |
+| iPhone 5              | 8.2.0 b5 | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-113.3.1)" | |
+| iPhone 5              | 8.3.0 b2 | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-115.4)" | |
+| iPhone 5              | 10.3.3   | A6  | "WebGL 1.0 (OpenGL ES 2.0 IMGSGX543-129)" | PowerVR SGX 543 |
+| iPhone 5s             | 8.1.3    | A7  | "WebGL 1.0 (OpenGL ES 2.0 Apple A7 GPU - 50.6.11)" | |
+| iPhone 6              | 8.1.1    | A8  | "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" | |
+| iPhone 6 Plus         | 8.1.1    | A8  | "WebGL 1.0 (OpenGL ES 2.0 Apple A8 GPU - 50.6.10)" | |
+| iPhone 6s             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | Apple A9 GPU |
+| iPhone 6s             | 10.3.3   | A9  | "WebGL 1.0 (OpenGL ES 2.0 Metal - 39.9)"   | Apple A9 GPU |
+| iPhone SE             | 9.3.5    | A9  | "WebGL 1.0 (OpenGL ES 2.0 Apple A9 GPU - 77.14)"   | Apple A9 GPU |
+| iPhone SE             | 11.1.1   | A9  | "WebGL 1.0 (OpenGL ES 2.0 Metal - 50.8)"   | Apple A9 GPU |
 | iPhone 7              | 10.0.1   | A10 | "WebGL 1.0 (OpenGL ES 2.0 Metal - 33)"             | |
 
 ## iOS Simulator
 
+MAX_TEXTURE_SIZE: 4096
+
 | DEVICE                | OS       | GPU | WEBGL_VERSION | WEBGL_RENDERER |
 |-----------------------|----------|-----|---------------|----------------|
-| iPhone 6s             | 9.3.0    |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-12.0.41)"   | "Apple Software Renderer" |
+| iPhone 6s             | 9.3.0    |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-12.0.41)"  | "Apple Software Renderer" |
+| iPhone 6s             | 11.2.0   |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-16.4.2)"   | "Apple Software Renderer" |
+| iPhone SE             | 11.2.0   |     | "WebGL 1.0 (OpenGL ES 2.0 APPLE-16.4.2)"   | "Apple Software Renderer" |
 
 ## Android Chrome
 
@@ -70,4 +74,5 @@
 | DEVICE                           | OS     | GPU             | WEBGL_VERSION                        | WEBGL_RENDERER |
 |----------------------------------|--------|-----------------|--------------------------------------|---|
 | MBP Retina, Mid 2014 <br>Safari 9    | 10.9.5 | Iris Pro        | "WebGL 1.0 (2.1 INTEL-10.14.73)" | "Intel Iris Pro OpenGL Engine" |
+
 
