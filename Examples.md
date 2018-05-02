@@ -27,6 +27,8 @@ MAX_TEXTURE_SIZE: 4096
 | iPhone SE             | 11.1.1   | A9  | "WebGL 1.0 (OpenGL ES 2.0 Metal - 50.8)"   | Apple A9 GPU |
 | iPhone 7              | 10.0.1   | A10 | "WebGL 1.0 (OpenGL ES 2.0 Metal - 33)"             | |
 
+iOS 10 以降で、WEBGL_VERSION の仕様が変化し、"Apple A{n} GPU" の文字列の代わりに "Metal" が埋め込まれるようになりました。代わりに WEBGL_RENDERER に "Apple A{n} GPU" が設定されています。
+
 ## iOS Simulator
 
 MAX_TEXTURE_SIZE: 4096
